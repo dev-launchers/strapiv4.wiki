@@ -1,4 +1,6 @@
 Welcome to the strapiv4 POSTMAN testing wiki!
+Change NODE_ENV=test
+
 Open Postman, click Import on the left corner
 <img width="1440" alt="image" src="https://github.com/dev-launchers/strapiv4/assets/109603295/4520f41e-89b0-4b0d-933b-881afdc9d8ed">
 
